@@ -10,7 +10,9 @@
         "url": "https://github.com/yoannmoinet/invisible-strings",
         "directory": ""
     },
-    "main": "./src/index.ts",
+    "main": "./dist/src/index.js",
+    "module": "./dist/src/index.mjs",
+    "types": "./dist/src/index.d.ts",
     "exports": {
         ".": "./src/index.ts"
     },

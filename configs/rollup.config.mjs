@@ -10,7 +10,7 @@ import path from 'path';
 import dts from 'rollup-plugin-dts';
 import esbuild from 'rollup-plugin-esbuild';
 
-import localPackageJson from '../package.json' assert { type: 'json' };
+import localPackageJson from '../package.json' with { type: 'json' };
 
 /**
  * @typedef {{
@@ -31,32 +31,43 @@ import localPackageJson from '../package.json' assert { type: 'json' };
  * @param {RollupOptions} config
  * @returns {RollupOptions}
  */
-export const bundle = (packageJson, config) => ({
-    input: 'src/index.ts',
-    ...config,
-    external: [
-        // All peer dependencies are external dependencies.
-        ...Object.keys(packageJson.peerDependencies),
-        // All dependencies are external dependencies.
-        ...Object.keys(packageJson.dependencies),
+export const bundle = (packageJson, config) => {
+    const external = [
         // We never want to include Node.js built-in modules in the bundle.
         ...modulePackage.builtinModules,
-        ...(Array.isArray(config.external) ? config.external : []),
-    ],
-    onwarn(warning, warn) {
-        // Ignore warnings about undefined `this`.
-        if (warning.code === 'THIS_IS_UNDEFINED') {
-            return;
-        }
-        warn(warning);
-    },
-    plugins: [
-        json(),
-        commonjs(),
-        nodeResolve({ preferBuiltins: true }),
-        ...(Array.isArray(config.plugins) ? config.plugins : []),
-    ],
-});
+    ];
+    if (packageJson.peerDependencies) {
+        // All peer dependencies are external dependencies.
+        external.push(...Object.keys(packageJson.peerDependencies));
+    }
+    if (packageJson.dependencies) {
+        // All dependencies are external dependencies.
+        external.push(...Object.keys(packageJson.dependencies));
+    }
+    if (config.external && Array.isArray(config.external)) {
+        // All external dependencies are external dependencies.
+        external.push(.../** @type {Array<any>}  */ (config.external));
+    }
+
+    return {
+        input: 'src/index.ts',
+        ...config,
+        external,
+        onwarn(warning, warn) {
+            // Ignore warnings about undefined `this`.
+            if (warning.code === 'THIS_IS_UNDEFINED') {
+                return;
+            }
+            warn(warning);
+        },
+        plugins: [
+            json(),
+            commonjs(),
+            nodeResolve({ preferBuiltins: true }),
+            ...(Array.isArray(config.plugins) ? config.plugins : []),
+        ],
+    };
+};
 
 /**
  * @param {PackageJson} packageJson
