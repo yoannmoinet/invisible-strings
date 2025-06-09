@@ -1,6 +1,7 @@
 /**
  * List of characters flagged by eslint's 'no-irregular-whitespace' rule.
  * cf. https://eslint.org/docs/latest/rules/no-irregular-whitespace#rule-details
+
 \u000B - Line Tabulation (\v) - <VT>
 \u000C - Form Feed (\f) - <FF>
 \u00A0 - No-Break Space - <NBSP>
@@ -25,13 +26,14 @@
 \u202F - Narrow No-Break Space - <NNBSP>
 \u205f - Medium Mathematical Space - <MMSP>
 \u3000 - Ideographic Space - <IDSP>
+
  */
 
-// Helper type for tuples.
-type Tuple<TItem, TLength extends number> = [TItem, ...TItem[]] & { length: TLength };
+import type { Tuple } from './types';
 
 /**
- * List of invisible characters used for encoding.
+ * Remaining list of invisible characters.
+ * These are not useable for encoding.
  */
 export const REMAINING_INVISIBLE_CHARS: string[] = [
     // These two are flagged by eslint's 'no-irregular-whitespace' rule.
@@ -48,10 +50,31 @@ export const REMAINING_INVISIBLE_CHARS: string[] = [
     '\u2068',
     '\u2069',
 ] as const;
+/**
+ * Invisible character used to separate encoded characters.
+ * This is used to separate the invisible characters from each other.
+ */
 export const DELIMITER = '\u2060' as const;
+/**
+ * Invisible character used to mark the start of an encoded string.
+ */
 export const BEGIN = '\u200C' as const;
+/**
+ * Invisible character used to mark the end of an encoded string.
+ */
 export const END = '\u200D' as const;
+
+/**
+ * Unknown invisible character.
+ * This is used when we can't find an invisible character.
+ */
 export const UNKNOWN_INVISIBLE = '\u180E' as const;
+/**
+ * Unknown character.
+ * This is used when we can't find a standard character.
+ */
+export const UNKNOWN_CHARACTER = '¿' as const;
+
 // Must be exactly 10, because we use this to encode charCode [0-9]+.
 export const INVISIBLE_NUMBERS: Tuple<string, 10> = [
     '\u2061',
@@ -66,18 +89,7 @@ export const INVISIBLE_NUMBERS: Tuple<string, 10> = [
     '\u206F',
 ] as const;
 
-// Here's how the characters show in code.
-JSON.stringify({
-    REMAINING_INVISIBLE_CHARS: ['᠎', '​', '', '‎', '‏', '⁦', '⁧', '⁨', '⁩'],
-    DELIMITER: '⁠',
-    BEGIN: '‌',
-    END: '‍',
-    UNKNOWN_INVISIBLE: '⁡',
-    INVISIBLE_NUMBERS: ['⁢', '⁣', '⁤', '⁪', '⁫', '⁬', '⁭', '⁮', '⁯'],
-});
-
 // List of the standard characters.
-export const UNKNOWN_CHARACTER = '¿' as const;
 export const STANDARD_CHARS: string[] = [
     'a',
     'b',
@@ -201,36 +213,3 @@ export const STANDARD_CHARS: string[] = [
     'õ',
     'ö',
 ] as const;
-
-/**
- * Mapping of standard characters to invisible characters
- */
-type CharacterMapping = Map<string, { translation: string; code: number }>;
-export const invisibleAlphabet: CharacterMapping = (() => {
-    const mapping: CharacterMapping = new Map();
-    for (const char of STANDARD_CHARS) {
-        // Decompose the standard character into its invisible counterpart.
-        const code = char.charCodeAt(0);
-        mapping.set(char, {
-            translation: code
-                .toString()
-                .split('')
-                .map((digit) => INVISIBLE_NUMBERS[Number(digit)])
-                .join(''),
-            code,
-        });
-    }
-
-    return mapping;
-})();
-
-/**
- * Reverse mapping of invisible characters to standard characters
- */
-export const reverseAlphabet: CharacterMapping = (() => {
-    const mapping: CharacterMapping = new Map();
-    for (const [char, { translation, code }] of invisibleAlphabet.entries()) {
-        mapping.set(translation, { translation: char, code });
-    }
-    return mapping;
-})();
