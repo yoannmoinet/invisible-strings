@@ -35,15 +35,17 @@ The project includes several scripts to help with development:
 
 - `src/` - Source files
   - `index.ts` - Main library entry point
+  - `helpers.ts` - Core helper functions for encoding/decoding
   - `constants.ts` - Constants used throughout the library
   - `types.ts` - TypeScript type definitions
-  - `index.test.ts` - Test suite
+  - `index.test.ts` - Tests for the main API
+  - `helpers.test.ts` - Tests for the helper functions
 - `configs/` - Configuration files for build tools
 - `dist/` - Compiled output (generated during build)
 
 ## Helper Functions
 
-The library includes several helper functions that can be used independently or as part of the main API. Here's a detailed explanation of each:
+The library includes several helper functions in the `helpers.ts` module that can be used independently or accessed through the main API via the `helpers` property. Here's a detailed explanation of each:
 
 ### `shuffleArray(array: string[]): string[]`
 

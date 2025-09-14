@@ -6,6 +6,7 @@
  * @returns A tuple of the specified length
  */
 export type Tuple<TItem, TLength extends number> = [TItem, ...TItem[]] & { length: TLength };
+
 /**
  * Type for character mappings.
  */
