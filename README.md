@@ -60,7 +60,7 @@ console.log(normalText); // Outputs: "This text will be invisible"
 
 ### Custom Dictionary
 
-You can also provide your own character mapping dictionary for more control:
+You can also provide your own dictionary for more control:
 
 ```typescript
 import is, { getDictionary } from 'invisible-strings';
@@ -74,6 +74,19 @@ const { toInvisible, fromInvisible } = is(customDictionary);
 // Use the same dictionary to encode and decode
 const hiddenMessage = toInvisible('Secret message');
 const visibleMessage = fromInvisible(hiddenMessage);
+```
+
+Alternatively, you can use the helpers directly from the main export:
+
+```typescript
+import is from 'invisible-strings';
+
+// Access helper functions
+const customDictionary = is.helpers.getDictionary();
+const reverseDictionary = is.helpers.getReverseDictionary(customDictionary);
+
+// Create a new instance with the custom dictionary
+const { toInvisible, fromInvisible } = is(customDictionary);
 ```
 
 ## API Reference
@@ -94,7 +107,22 @@ is(initialDictionary?: Dictionary) => {
 
 ### Helper Functions
 
-The library exports several helper functions like `getDictionary()`, `toInvisible()`, and `fromInvisible()` that you can use directly.
+The library provides several helper functions that can be accessed through the main export's `helpers` property:
+
+```typescript
+import is from 'invisible-strings';
+
+// Access helpers
+const { getDictionary, getReverseDictionary, toInvisible, fromInvisible, shuffleArray } = is.helpers;
+```
+
+These helper functions include:
+
+- `getDictionary()` - Creates a new randomized character mapping dictionary
+- `getReverseDictionary(dictionary)` - Reverses a character mapping dictionary
+- `toInvisible(dictionary, input)` - Converts a string to invisible characters using the provided dictionary
+- `fromInvisible(reverseDictionary, input)` - Converts invisible characters back to a normal string
+- `shuffleArray(array)` - Utility function to shuffle an array
 
 For detailed information about these helpers and how they work, please see the [CONTRIBUTING.md](./CONTRIBUTING.md) file.
 

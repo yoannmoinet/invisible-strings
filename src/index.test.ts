@@ -47,7 +47,8 @@ Maybe even more new lines.`,
                 '⁮⁪⁠⁢⁡⁢⁠⁢⁢⁫⁠⁢⁢⁬⁠⁢⁡⁫⁠⁢⁢⁡⁠⁢⁡⁤⁠⁤⁣⁠⁢⁢⁬⁠⁢⁡⁢⁠⁢⁢⁫⁠⁢⁢⁬⁠⁤⁣⁠⁯⁭⁠⁢⁢⁡⁠⁢⁡⁡⁠⁤⁣⁠⁢⁢⁯⁠⁯⁭⁠⁢⁢⁬⁠⁤⁣⁠⁢⁢⁣⁠⁢⁡⁮⁠⁢⁢⁭⁠⁢⁢⁫⁠⁤⁣⁠⁢⁡⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁢⁠⁢⁡⁯⁠⁢⁡⁢⁠⁤⁣⁠⁪⁯⁠⁤⁣⁠⁯⁠⁤⁣⁠⁢⁢⁡⁠⁢⁡⁢⁠⁢⁢⁯⁠⁤⁣⁠⁢⁡⁮⁠⁢⁡⁫⁠⁢⁢⁡⁠⁢⁡⁢⁠⁢⁢⁫⁠⁤⁣⁠⁯⁭⁠⁢⁢⁡⁠⁢⁡⁡⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁬⁠⁢⁢⁭⁠⁢⁡⁣⁠⁢⁡⁣⁠⁢⁢⁫⁠⁪⁬⁠⁢⁡⁠⁮⁪⁠⁢⁡⁪⁠⁢⁡⁫⁠⁢⁢⁫⁠⁤⁣⁠⁢⁡⁫⁠⁢⁢⁫⁠⁤⁣⁠⁯⁭⁠⁤⁣⁠⁢⁢⁬⁠⁢⁡⁢⁠⁢⁢⁫⁠⁢⁢⁬⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁬⁠⁢⁢⁪⁠⁢⁡⁫⁠⁢⁢⁡⁠⁢⁡⁤⁠⁤⁣⁠⁢⁢⁯⁠⁢⁡⁫⁠⁢⁢⁬⁠⁢⁡⁪⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁢⁠⁢⁡⁯⁠⁢⁡⁢⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁣⁠⁢⁡⁢⁠⁯⁯⁠⁢⁡⁫⁠⁯⁭⁠⁢⁡⁮⁠⁤⁣⁠⁯⁯⁠⁢⁡⁪⁠⁯⁭⁠⁢⁢⁪⁠⁯⁭⁠⁯⁯⁠⁢⁢⁬⁠⁢⁡⁢⁠⁢⁢⁪⁠⁢⁢⁫⁠⁫⁮⁠⁤⁣⁠⁬⁪⁠⁤⁤⁠⁯⁫⁠⁪⁤⁠⁬⁢⁠⁪⁫⁠⁪⁪⁠⁪⁬⁠⁫⁯⁠⁣⁤⁤⁠⁣⁤⁫⁠⁣⁤⁬⁠⁫⁮⁠⁤⁣⁠⁯⁭⁠⁢⁢⁡⁠⁢⁡⁡⁠⁤⁣⁠⁯⁮⁠⁢⁢⁪⁠⁯⁭⁠⁯⁯⁠⁢⁡⁭⁠⁢⁡⁢⁠⁢⁢⁬⁠⁢⁢⁫⁠⁤⁣⁠⁪⁡⁠⁢⁢⁬⁠⁢⁡⁢⁠⁢⁢⁫⁠⁢⁢⁬⁠⁪⁢⁠⁤⁣⁠⁯⁢⁠⁯⁯⁠⁢⁢⁢⁠⁢⁡⁡⁠⁢⁡⁢⁠⁯⁤⁠⁤⁣⁠⁢⁣⁤⁠⁢⁢⁫⁠⁯⁭⁠⁢⁡⁯⁠⁢⁢⁣⁠⁢⁡⁮⁠⁢⁡⁢⁠⁢⁣⁫⁠⁤⁣⁠⁯⁭⁠⁢⁢⁡⁠⁢⁡⁡⁠⁤⁣⁠⁢⁢⁫⁠⁢⁢⁢⁠⁢⁡⁯⁠⁢⁡⁢⁠⁤⁣⁠⁢⁢⁡⁠⁢⁢⁭⁠⁢⁡⁯⁠⁯⁮⁠⁢⁡⁢⁠⁢⁢⁪⁠⁢⁢⁫⁠⁤⁣⁠⁪⁮⁠⁪⁯⁠⁫⁡⁠⁫⁢⁠⁫⁣⁠⁫⁤⁠⁫⁪⁠⁫⁫⁠⁫⁬⁠⁫⁭⁠⁪⁬⁠⁢⁡⁠⁢⁡⁠⁭⁭⁠⁯⁭⁠⁢⁣⁢⁠⁯⁮⁠⁢⁡⁢⁠⁤⁣⁠⁢⁡⁢⁠⁢⁢⁮⁠⁢⁡⁢⁠⁢⁢⁡⁠⁤⁣⁠⁢⁡⁯⁠⁢⁢⁢⁠⁢⁢⁪⁠⁢⁡⁢⁠⁤⁣⁠⁢⁢⁡⁠⁢⁡⁢⁠⁢⁢⁯⁠⁤⁣⁠⁢⁡⁮⁠⁢⁡⁫⁠⁢⁢⁡⁠⁢⁡⁢⁠⁢⁢⁫⁠⁪⁬',
         },
     ])('Should encode and decode $description.', async ({ input, expected }) => {
-        const { toInvisible, fromInvisible } = await import('.');
+        const invisibleStrings = await import('.');
+        const { toInvisible, fromInvisible } = invisibleStrings.default;
 
         const invisible = toInvisible(input);
         const visible = fromInvisible(invisible);
@@ -60,7 +61,8 @@ Maybe even more new lines.`,
     });
 
     test('Should encode and decode with tagged template helpers.', async () => {
-        const { invisible, visible } = await import('.');
+        const invisibleStrings = await import('.');
+        const { invisible, visible } = invisibleStrings.default;
 
         const var1 = 'variable1';
         const var2 = 'variable2';
@@ -79,5 +81,16 @@ Maybe even more new lines.`;
 
         // When decoded, it should match the original input
         expect(visibleString).toBe(input);
+    });
+
+    test('Should access helper functions through the main export', async () => {
+        const invisibleStrings = await import('.');
+
+        // Check that all helper functions are exported
+        expect(typeof invisibleStrings.helpers).toBe('object');
+        expect(typeof invisibleStrings.helpers.getDictionary).toBe('function');
+        expect(typeof invisibleStrings.helpers.getReverseDictionary).toBe('function');
+        expect(typeof invisibleStrings.helpers.toInvisible).toBe('function');
+        expect(typeof invisibleStrings.helpers.fromInvisible).toBe('function');
     });
 });
